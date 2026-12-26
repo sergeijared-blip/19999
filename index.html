@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 19th Birthday, Baby!</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #FFF9DB;
+    color: #6B572E;
+    overflow-x: hidden;
+}
+
+/* ENTRANCE */
+
+#entrance {
+    position: fixed;
+    inset: 0;
+    background: #FFF4BF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 10;
+    transition: opacity 1s ease, visibility 1s ease;
+}
+
+#entrance h1 {
+    font-size: clamp(35px, 8vw, 65px);
+    color: #A88435;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    animation: fadeIn 2s ease;
+    text-align: center;
+}
+
+#enterButton {
+    border: 1px solid #C9A84C;
+    background: transparent;
+    color: #96752F;
+    padding: 13px 38px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+#enterButton:hover {
+    background: #C9A84C;
+    color: white;
+    transform: scale(1.05);
+}
+
+.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* BIRTHDAY PAGE */
+
+#birthdayPage {
+    min-height: 100vh;
+    padding: 65px 20px;
+    display: none;
+    justify-content: center;
+    align-items: flex-start;
+    background: #FFF9DB;
+}
+
+.letter-container {
+    width: 100%;
+    max-width: 850px;
+    background: #FFFDF2;
+    padding: 55px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(150, 120, 50, 0.10);
+    animation: slideUp 1.5s ease;
+}
+
+.letter-title {
+    text-align: center;
+    font-size: clamp(30px, 6vw, 43px);
+    color: #A88435;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #B69A58;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.letter-content {
+    font-size: 16px;
+    line-height: 2;
+    text-align: justify;
+    color: #6B572E;
+}
+
+.letter-content p {
+    margin-bottom: 25px;
+    opacity: 0;
+    animation: fadeIn 1.5s ease forwards;
+}
+
+.letter-content p:nth-child(1) { animation-delay: 0.3s; }
+.letter-content p:nth-child(2) { animation-delay: 0.6s; }
+.letter-content p:nth-child(3) { animation-delay: 0.9s; }
+.letter-content p:nth-child(4) { animation-delay: 1.2s; }
+.letter-content p:nth-child(5) { animation-delay: 1.5s; }
+.letter-content p:nth-child(6) { animation-delay: 1.8s; }
+
+.ending {
+    text-align: center;
+    color: #A88435;
+    font-size: 19px;
+    margin-top: 40px;
+    line-height: 2;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    #birthdayPage {
+        padding: 25px 12px;
+    }
+
+    .letter-container {
+        padding: 30px 22px;
+    }
+
+    .letter-content {
+        font-size: 14px;
+        line-height: 1.9;
+        text-align: left;
+    }
+
+    .subtitle {
+        margin-bottom: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ENTRANCE -->
+
+<div id="entrance">
+    <h1>Happy Birthday</h1>
+    <button id="enterButton" onclick="enterWebsite()">
+        TAP TO ENTER
+    </button>
+</div>
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="backgroundMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- BIRTHDAY LETTER -->
+
+<section id="birthdayPage">
+
+<div class="letter-container">
+
+<h1 class="letter-title">Happy 19th Birthday, Baby!</h1>
+
+<div class="subtitle">I love you</div>
+
+<div class="letter-content">
+
+<p>Hello, baby! Happy birthday!! It is your first birthday with me, and I am genuinely so glad that I have the chance to celebrate this special day with you. Me so lucky for having a woman like you in my life. You deserve all the love, care, happiness, and everything beautiful that this world has to offer. I hope today reminds you of how special you are and how much you mean to the people around you, especially to me. I may not have everything figured out, and I may not always know the perfect things to say, but I hope you never doubt how much I love and appreciate you. I am so grateful that I get to be part of your life and witness another year of you growing, learning, and becoming the woman you are today. Me loves you very, very much, baby!!</p>
+
+<p>I hope you know that you are very important to me, and I never want you to feel otherwise. I am sorry if I am hard to understand sometimes, especially when it comes to the way I express myself or how I handle certain situations. I know that there are things about my attitude and the way I do pakikitungo that I still need to work on, and I genuinely want to become better, not only for you but also for myself and the people who surround me. I will do my best to change how I act, how I communicate, and how I treat the people around me. I truly appreciate you for being patient with me, even during the times when understanding me is not that easy. I also appreciate the way you lowered your pride when you had to apologize to our friends. I know that it takes a lot to set your pride aside, and I value that more than you probably realize. I hope you know that I see those little things, baby. I appreciate your efforts, and I never want you to think that they go unnoticed.</p>
+
+<p>Also, I want you to know that I am very, very proud of you. You keep on trying as much as you can, even when things become difficult, and I hope you know that all your efforts are being seen and appreciated. I may not always be there to witness everything you go through, but I know that there are days when things are not as easy as they seem. Despite that, you still find ways to continue, and that is something I genuinely admire about you. I am so proud of you, bambolina. Me so proud of you for trying your best each day, for choosing to keep going, and for not giving up even when things get overwhelming. Please don't be too hard on yourself whenever things don't go according to your plans, okay? You don't have to accomplish everything in one day, and you don't have to prove anything to anyone just to be worthy of appreciation. I will always be proud of you, even on the days when all you can do is get through the day. I hope you continue to believe in yourself as much as I believe in you. You deserve to be appreciated, celebrated, and reminded of how capable you are.</p>
+
+<p>I will do tirik ng candle sa church tomorrow to celebrate your birthday, hihihi, because that's what my family taught me. Kapag birthday, magtirik ng candle, and I will definitely do it for you. :p I will include you in my prayers and ask God to guide you throughout this new chapter of your life. I hope He gives you the strength to overcome whatever challenges may come your way, the courage to pursue everything you dream of, and the happiness that you genuinely deserve. I am so happy that you are 19 already!! Ihh, magiging gurang na siya, HAHAHAHA, pero that's okay, that's a part of life. You'll continue to grow, experience new things, and discover more about yourself, and I hope I get to witness those moments with you. I want to be there not only during your happiest days but also during the days when you need someone to lean on. I want to celebrate your achievements, listen to your stories, and remind you that you don't have to face everything alone.</p>
+
+<p>And, baby, I want you to know na mahal na mahal kita. Kahit paulit-ulit ko pang sabihin, I will never get tired of reminding you that you are loved. Minamahal kita ng sobra pa sa sobra, and I hope my actions will always give you reasons to feel that love. Hindi ko kaya mag-go sa day ko without talking to youuuuuu, to be honest. HAHAHAHA. You have become such an important part of my everyday life, and even the simplest conversations with you make my days a little better. I look forward to hearing about your day, your random stories, your little rants, and even the most nonsense things we get to talk about. I want you to enjoy being 19, baby. Don't rush yourself, don't pressure yourself too much, and don't forget to give yourself the love and understanding you so freely give to other people. You deserve all of that, too. I hope this year brings you countless reasons to smile, opportunities to grow, and memories that you will look back on with a happy heart.</p>
+
+<p>Happy birthday, babyyyy!!!! I hope you enjoy your special day because you deserve nothing less than the best. Thank you for being here, for being yourself, and for allowing me to be part of your life. I am looking forward to celebrating more birthdays with you, making more memories, and seeing you achieve all the things you've been working hard for. Whatever happens, I hope you always remember that you have someone who genuinely believes in you, appreciates you, and wants to see you happy. I'll be here, baby. I will continue supporting you, cheering for you, and loving you through every chapter of your life. Mahal na mahal kita, bambolina. Happy 19th birthday, my love!!</p>
+
+</div>
+
+<div class="ending">
+Always yours,<br>
+Your baby.
+</div>
+
+</div>
+</section>
+
+<script>
+function enterWebsite() {
+
+    const entrance = document.getElementById("entrance");
+    const birthdayPage = document.getElementById("birthdayPage");
+    const music = document.getElementById("backgroundMusic");
+
+    entrance.classList.add("hide");
+
+    birthdayPage.style.display = "flex";
+
+    music.volume = 0.35;
+    music.play().catch(error => {
+        console.log("Music could not play:", error);
+    });
+
+    setTimeout(() => {
+        entrance.style.display = "none";
+    }, 1000);
+}
+</script>
+
+</body>
+</html>
